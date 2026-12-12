@@ -17,11 +17,6 @@ captures
 !*.xcworkspace/contents.xcworkspacedata
 **/xcshareddata/WorkspaceSettings.xcsettings
 node_modules/
-
-# Project exclude paths
-/.github/
-/androidApp/
-/desktopApp/
-/gradle/
-/iosApp/
-/shared/
+DerivedData/
+*.ipa
+/ipa/
